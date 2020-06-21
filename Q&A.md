@@ -34,6 +34,11 @@ The questions are split into two parts: questions regarding specific files and g
     * submission.py : Code for creating a submission dataframe by making predictions for all test images
 	    * _Why is this in the train folder?_
 	    * _What does net.eval() do?_
+             * It makes sure the model is in evaluation mode, according to this [tutorial](https://pytorch.org/tutorials/beginner/saving_loading_models.html?highlight=eval) which states
+
+```Remember that you must call model.eval() to set dropout and batch normalization layers to evaluation mode before running inference. Failing to do this will yield inconsistent inference results.```
+The following discussion is interesting [discussion](https://discuss.pytorch.org/t/model-eval-vs-with-torch-no-grad/19615/38)
+
     * train.py : Contains Trainer class, which can train a model using some settings and dataloaders
 * visualization
     * slice_potter.py : Functions for plotting slices or acquisitions of slices
@@ -48,5 +53,6 @@ The questions are split into two parts: questions regarding specific files and g
 
 ### General questions
 * _Why is everything in scripts even if only used once? Aren't notebooks more clear?_
+    * Initially we had a lot of repeating code because everyone was testing/working in a separate notebook. So another persons progress could be missed if someone did not look into that particular notebook. We decided to put everthing in scripts because the code is then more centralised and easier to maintain. In a notebook you can import these scripts and use one liners to call the modules and methods with the correct parameters.
 * _Do we have a single "main" notebook/script?_
 * _Which files make up our "complete" pipeline, from start to finish, in what order, and what do they do?_
