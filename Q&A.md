@@ -2,18 +2,18 @@ Below, we will list all questions regarding our project that we had during devel
 The questions are split into two parts: questions regarding specific files and general questions.
 
 ### Questions regarding File Structure (? = question)
-- dataset
-    + create_slices.py : Generates slice data
-	+ _What is the structure of the created data?_
-    + cross_validation.py : Splits the data into folds for cross-validation
-    + patient_dataframes.py : Creates train and validation patient dataframes
-	++ _How is this different from get_train_and_val in cross_validation.py?_
-    + patient_dataset.py : Class for the dataset of patients (for combined model training)
-    + preprocessing.py : Contains code for preprocessing the data
-	+ _Where is this code used?_
-    + slice_dataframes.py : Creates train and validation slice dataframes
-	+ _How is this different from get_train_and_val in cross_validation.py?_
-    + slice_dataset.py : Class for the dataset of slices (for CNN model training)
+* dataset
+    * create_slices.py : Generates slice data
+	* _What is the structure of the created data?_
+    * cross_validation.py : Splits the data into folds for cross-validation
+    * patient_dataframes.py : Creates train and validation patient dataframes
+	* _How is this different from get_train_and_val in cross_validation.py?_
+    * patient_dataset.py : Class for the dataset of patients (for combined model training)
+    * preprocessing.py : Contains code for preprocessing the data
+	* _Where is this code used?_
+    * slice_dataframes.py : Creates train and validation slice dataframes
+	* _How is this different from get_train_and_val in cross_validation.py?_
+    * slice_dataset.py : Class for the dataset of slices (for CNN model training)
 - examples
     + full-pipeline.ipynb : Non-finished version of our pipeline
 	+ _Why feature vector model?_
