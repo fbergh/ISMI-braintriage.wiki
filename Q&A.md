@@ -28,6 +28,7 @@ The questions are split into two parts: questions regarding specific files and g
     * lstm.py : Contains class for a (possibly bi-directional) LSTM model
     * omnipotent_resnet.py : Contains Net class (Omnipotent ResNet)
 	    * _What does this do/what is an omnipotent ResNet?_
+            * The omni potent is a Class that can take any Resnet Model as its parameter. We knew that we were going to use a Resnet model, change the output layer and maybe the input layer as well. However, we were not sure about which Resnet Model exactly. The omnipotent resnet is usefull because it can take in any Resnet and change the output layers etc. The idea is that we do not have to reuse code.
     * resnet.py : Contains ResNet class
 * train
     * submission.py : Code for creating a submission dataframe by making predictions for all test images
