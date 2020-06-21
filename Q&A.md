@@ -7,7 +7,7 @@ The questions are split into two parts: questions regarding specific files and g
 	+ _What is the structure of the created data?_
     + cross_validation.py : Splits the data into folds for cross-validation
     + patient_dataframes.py : Creates train and validation patient dataframes
-	+ _How is this different from get_train_and_val in cross_validation.py?_
+	++ _How is this different from get_train_and_val in cross_validation.py?_
     + patient_dataset.py : Class for the dataset of patients (for combined model training)
     + preprocessing.py : Contains code for preprocessing the data
 	+ _Where is this code used?_
