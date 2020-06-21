@@ -11,6 +11,7 @@ The questions are split into two parts: questions regarding specific files and g
     * patient_dataset.py : Class for the dataset of patients (for combined model training)
     * preprocessing.py : Contains code for preprocessing the data
 	    * _Where is this code used?_
+            * The preprocessing code is called in the [SliceDataset](https://github.com/fbergh/ISMI-braintriage/blob/cd8be8c6d37705ca9a0844e48fbda7940999b73b/code/dataset/slice_dataset.py#L28) class before returning the sample. The [Preprocessing](https://github.com/fbergh/ISMI-braintriage/blob/cd8be8c6d37705ca9a0844e48fbda7940999b73b/code/dataset/preprocessing.py) module contains a preprocess method which Normalizes and Center Crops each image. 
     * slice_dataframes.py : Creates train and validation slice dataframes
 	    * _How is this different from get_train_and_val in cross_validation.py?_
     * slice_dataset.py : Class for the dataset of slices (for CNN model training)
