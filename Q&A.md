@@ -48,7 +48,9 @@ The following discussion is interesting [discussion](https://discuss.pytorch.org
     * _Doesn't this script test the model? Then why is it called test-combinednet.py?_
 * test-resnet.py : Script that trains a ResNet model
     * _When is this used?_
-    * _Doesn't this script test the model? Then why is it called test-resnet.py?_
+        * This is used to train the network on the Cartesius server. It is easier to start the training/testing with a script compared to a notebook. You can write a bash script on the cartesius server and call this test-resnet.py script with some parameters to start training the network. 
+    * _Doesn't this script ~test~ train the model? Then why is it called test-resnet.py?_
+        * I agree, it would be more appropriate to call it train-resnet.py
 * utils.py : set_seed function
 
 ### General questions
