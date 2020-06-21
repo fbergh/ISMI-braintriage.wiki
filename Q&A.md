@@ -4,7 +4,7 @@ The questions are split into two parts: questions regarding specific files and g
 ### Questions regarding File Structure (? = question)
 * dataset
     * create_slices.py : Generates slice data
-	* _What is the structure of the created data?_
+	    * _What is the structure of the created data?_
     * cross_validation.py : Splits the data into folds for cross-validation
     * patient_dataframes.py : Creates train and validation patient dataframes
 	* _How is this different from get_train_and_val in cross_validation.py?_
