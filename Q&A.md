@@ -33,7 +33,7 @@ The questions are split into two parts: questions regarding specific files and g
 * train
     * submission.py : Code for creating a submission dataframe by making predictions for all test images
 	    * _Why is this in the train folder?_
-               * You're right, I think it should be in another folder, for example a test folder. 
+             * You're right, I think it should be in another folder, for example a test folder. 
 	    * _What does net.eval() do?_
              * It makes sure the model is in evaluation mode, according to this [tutorial](https://pytorch.org/tutorials/beginner/saving_loading_models.html?highlight=eval) which states
 
