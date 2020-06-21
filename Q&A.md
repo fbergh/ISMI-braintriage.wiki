@@ -14,6 +14,7 @@ The questions are split into two parts: questions regarding specific files and g
             * The preprocessing code is called in the [SliceDataset](https://github.com/fbergh/ISMI-braintriage/blob/cd8be8c6d37705ca9a0844e48fbda7940999b73b/code/dataset/slice_dataset.py#L28) class before returning the sample. The [Preprocessing](https://github.com/fbergh/ISMI-braintriage/blob/cd8be8c6d37705ca9a0844e48fbda7940999b73b/code/dataset/preprocessing.py) module contains a preprocess method which Normalizes and Center Crops each image. 
     * slice_dataframes.py : Creates train and validation slice dataframes
 	    * _How is this different from get_train_and_val in cross_validation.py?_
+            * There is not much difference, the main difference is that the _get_train_and_val_ method in the _cross_validation.py_ module is that in the _slice_dataframes.py_ module the data is split in validation and training data based on a percentage whereas in the _cross_validation.py_ module it is based on a fold.
     * slice_dataset.py : Class for the dataset of slices (for CNN model training)
 * examples
     * full-pipeline.ipynb : Non-finished version of our pipeline
