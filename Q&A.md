@@ -16,10 +16,9 @@ The questions are split into two parts: questions regarding specific files and g
 	    * _How is this different from get_train_and_val in cross_validation.py?_
             * There is not much difference, the main difference is that the _get_train_and_val_ method in the _cross_validation.py_ module is that in the _slice_dataframes.py_ module the data is split in validation and training data based on a percentage whereas in the _cross_validation.py_ module it is based on a fold.
     * slice_dataset.py : Class for the dataset of slices (for CNN model training)
-    * _Why do we still have this notebook?_
 * examples
     * full-pipeline.ipynb : Non-finished version of our pipeline
-            
+            * _Why do we still have this notebook?_
 	    * _Why feature vector model?_
             * We created this model as a placeholder for the CNN. We were trying to come up with a model that combines the CNN and LSTM. However, for simplicity we decided to use a simple feature vector model since we knew that we were going to extract the featurevectors from the last but one layer of the ResNet Model.
     * train_vgg.ipynb : Example pipeline using VGG-11
