@@ -19,7 +19,7 @@ The questions are split into two parts: questions regarding specific files and g
 * examples
     * full-pipeline.ipynb : Non-finished version of our pipeline
 	    * _Why feature vector model?_
-                    * We created this model as a placeholder for the CNN. We were trying to come up with a model that combines the CNN and LSTM. However, for simplicity we decided to use a simple feature vector model since we knew that we were going to extract the featurevectors from the last but one layer of the ResNet Model.
+                * We created this model as a placeholder for the CNN. We were trying to come up with a model that combines the CNN and LSTM. However, for simplicity we decided to use a simple feature vector model since we knew that we were going to extract the featurevectors from the last but one layer of the ResNet Model.
             * __NEW__ _Why do we still have this notebook?_
     * train_vgg.ipynb : Example pipeline using VGG-11
 * models
