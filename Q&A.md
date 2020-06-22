@@ -18,6 +18,7 @@ The questions are split into two parts: questions regarding specific files and g
     * slice_dataset.py : Class for the dataset of slices (for CNN model training)
 * examples
     * full-pipeline.ipynb : Non-finished version of our pipeline
+            * __NEW__ _Why do we still have this notebook?_
 	    * _Why feature vector model?_
             * We created this model as a placeholder for the CNN. We were trying to come up with a model that combines the CNN and LSTM. However, for simplicity we decided to use a simple feature vector model since we knew that we were going to extract the featurevectors from the last but one layer of the ResNet Model.
     * train_vgg.ipynb : Example pipeline using VGG-11
