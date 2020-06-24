@@ -1,3 +1,4 @@
+
 The list below contains all the information you need to understand our file structure. For more information on how to run these files and/or reproduce our results, please see the [[How-to]] page of our wiki.
 
 Deprecated scrips are denoted with _(deprecated)_; scripts that you can run from command line are denoted with __(runnable)__ (see [[How-to]]).
@@ -18,6 +19,9 @@ Deprecated scrips are denoted with _(deprecated)_; scripts that you can run from
         + A notebook containing an old version of our pipeline; it extracts slices from our dataset (now handled by `create_slices.py`, plots some slices (`slice_plotter.py`), splits both the the slice and the patient data into training and validation sets (`slice_dataframes.py`, `patient_dataframes.py`), defines an implementation of slice and patient datasets (`slice_dataset.py`, `patient_dataset.py`), combines the old feature vector model (`feature_vector_model.py`) with an LSTM (`lstm.py`) to create a combined network (`combined_net.py`), and trains the components of the network (contents of the __train__ folder).
     + `train_vgg.ipynb` 
         + The  baseline notebook that was provided in the project assignment; it trains and tests a VGG-based network to predict whether a patient is "normal" or "abnormal".
+- __failure_analysis__: Notebooks for failure analysis.
+    + `failure_analysis.ipynb`
+	    + A notebook containing some very rudimentary code for failure analysis, currently produces a lot of errors.
 - __models__: Scripts containing specifications for the various components of our model.
     + `combined_net.py` 
         + The implementation of our complete network, which combines a ResNet (see `omnipotent_resnet.py`) and an LSTM (see `lstm.py`). The combined net takes a ResNet that has been trained to predict whether a slice came from a "normal" or an "abnormal" patient, removes the final layer in order to make the ResNet produce "feature vectors", and feeds these feature vectors to the LSTM. The `CombinedNet` class also contains a function that allows us to "freeze" the weights of the ResNet component, so that they will not be updated during training.
