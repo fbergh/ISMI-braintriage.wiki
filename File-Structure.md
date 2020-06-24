@@ -5,7 +5,7 @@ Deprecated scrips are denoted with _(deprecated)_; scripts that you can run from
 
 - __dataset__: All of the code for extracting slices from the data, dataset structures for slices and patients that we can feed to data loaders, and splitting the data for cross validation and training.
     + `create_slices.py` __(runnable)__ 
-        + Runnable script that extracts all slices for all participants from the data and stores them in a separate folder, while also storing a CSV file that keeps track of which slice belongs to which patient and label (normal/abnormal) of that patient. This CSV is used as a reference by the slice and patient datasets, so that they know which files belong to which patient/label (see [[How-to]] for how this works). 
+        + Runnable script that extracts all slices for all participants from the data and stores them in a separate folder, while also storing a CSV file that keeps track of which slice belongs to which patient and the label (normal/abnormal) belonging to that patient. This CSV is used as a reference by the slice and patient datasets, so that they know which files belong to which patient/label (see [[How-to]] for how this works). 
     + `cross_validation.py`
         + Script that contains functions related to cross-validation: `create_k_strat_folds` splits the sets of normal and abnormal patients into a specified (k) number of stratified folds, whereas `get_train_and_val` returns the folds that belong to the training set and the validation set, given a particular validation fold index.
     + `patient_dataframes.py` 
