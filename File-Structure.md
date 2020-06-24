@@ -36,7 +36,7 @@ Deprecated scrips are denoted with _(deprecated)_; scripts that you can run from
         + Basic implementation of our redefined ResNet model for ResNet-34; this implementation was made redundant by `omnipotent_resnet.py`, which is much more flexible.
 - __test__: Code for using a trained (ResNet + LSTM) model to create a valid submission file.
     + `submission.py` __(runnable)__ 
-        + Script that takes several parameters (such as the location of a trained model's parameter file and various specifics of the model to test) which it uses to recreate a trained model; this model is then used to obtain probabilities and labels (i.e. "normal"/"abnormal") for every patient in the test set, which are finally written to a submission file.
+        + Script that takes several parameters (such as the location of a trained model's parameter file and various specifics of the model to test) which it uses to recreate a trained model. This model is then used to obtain probabilities and labels (i.e. "normal"/"abnormal") for every patient in the test set, which are finally written to a submission file.
 - __train__: All of the code we used to train our model: a general training loop and specific calls to that loop for different stages in our model training.
     + `train.py` 
         + Script containing the `Trainer` class, that can be instantiated using several training parameters (e.g. model, criterion, optimizer, data loaders, number of epochs) and can then be used to train a model. It has some functions for training and validation and some helper functions, as well as the `train_and_validate` function we use to train (and validate) all of our models and save the best model.
