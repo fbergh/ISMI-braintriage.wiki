@@ -2,12 +2,13 @@ This page contains a detailed explanation of how our code can be used to train a
 
 Our code does not consist of a single, easy-to-run notebook. Instead, to keep things modular and to allow us to easily run the various components of our code separately on cloud platforms, we opted to use separate scripts all containing different parts of our code. Running our code requires running some of these files from a command prompt; below, we will explain how to run these files in order to reproduce our results.
 
-There are a total of 5 files that can be run from command line: 
+There are a total of 6 files that can be run from command line: 
 1. `create_slices.py`
-1. `train_resnet.py`
-1. `train_lstm.py`
-1. `train_combinednet.py`
-1. `submission.py`
+2. `create_data_split.py`
+3. `train_resnet.py`
+4. `train_lstm.py`
+5. `train_combinednet.py`
+6. `submission.py`
 
 In order to reproduce our results, these files need to be run in the order specified above. How to do this is explained below.
 
@@ -26,14 +27,17 @@ This file has four parameters:
 + `--train` This parameter specifies whether the slices from the training data should be extracted (leaving it out will result in the training data not being extracted; can be useful if you already have the training data and wish to extract the test data only).
 + `--test` This parameter specifies whether the slices from the test data should be extracted (leaving it out will result in the test data not being extracted; can be useful if you already have the test data and wish to extract the training data only).
 
-#### 2. `train_resnet.py`
+#### 2. `create_data_split.py`
 ???
 
-#### 3. `train_lstm.py`
+#### 3. `train_resnet.py`
 ???
 
-#### 4. `train_combinednet.py`
+#### 4. `train_lstm.py`
 ???
 
-#### 5. `submission.py`
+#### 5. `train_combinednet.py`
+???
+
+#### 6. `submission.py`
 ???
