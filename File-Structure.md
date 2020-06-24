@@ -13,7 +13,7 @@ Deprecated scrips are denoted with _(deprecated)_; scripts that you can run from
     + `patient_dataset.py` 
         + File containing a class for the dataset structure for patients, which is compatible with data loaders. The getter function for this dataset can return a single slice or a set of slices for a given patient; it also applies our preprocessing steps to the slices before returning them. This dataset structure is used to train our complete network (ResNet + LSTM).
     + `preprocessing.py` 
-        + Script containing functions for preprocessing slices. `preprocess` preprocesses images by standardizing and center cropping them (leaving images of 426 by 426 pixels). The `get_dataset_mean_std` function was used to find the mean and standard deviation per acquisition over the entire training set; the outputs of this function are now hardcoded into the preprocessing process.
+        + Script containing functions for preprocessing slices. `preprocess` preprocesses images by standardizing and center cropping them (leaving images of 426 by 426 pixels). The `get_dataset_mean_std` function was used to find the mean and standard deviation per acquisition over the entire training set; the outputs of this function are now hardcoded into the standardisation.
     + `slice_dataframes.py` 
         + Script containing the `get_slice_train_val_dataframes` which randomly shuffles the slices and splits them into a training and validation set using some specified training percentage. This function does not take patients into account; it could be that slices belonging to one patient end up in both the training and the validation set.
     + `slice_dataset.py` 
