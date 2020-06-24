@@ -1,5 +1,5 @@
 
-The list below contains all the information you need to understand our file structure. For more information on how to run these files and/or reproduce our results, please see the [[How-to]] page of our wiki.
+The list below contains all the information you need to understand our file structure. For more information on how to run these files and/or reproduce our results, please see the [[How-to]]page of our wiki.
 
 Deprecated scrips are denoted with _(deprecated)_; scripts that you can run from command line are denoted with __(runnable)__ (see [[How-to]]).
 
