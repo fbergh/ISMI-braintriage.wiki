@@ -16,7 +16,7 @@ In order to reproduce our results, these files need to be run in the order speci
 #### 1. `create_slices.py`
 The first file that needs to be executed is `create_slices.py`, which takes the data (the training and testing files we were given for the project) and splits it into separate slice files, one per slice, using naming scheme `<patient_nr>_<slice_id>.pt`, where `<patient_nr>` is the identifying number of the patient the slice belongs to and `<slice_id>` is the index of the slice (integer between 0 and 31). Splitting the data into separate slice files is required in order to use our dataset structures (see `patient_dataset.py` and `slice_dataset.py` in [[File Structure]]). The script also creates a file, `labels_slices.csv`, which stores (patient number, slice number, class (normal/abnormal)) combinations.
 
-The command required to run this file from the command prompt has the following shape:
+The command required to run this script from the command prompt has the following shape:
 
 ```python create_slices.py -d <data path> -o <output path> --train --test```
 
@@ -43,7 +43,28 @@ This file has three parameters:
 + `-ds <data split path>` The path to where the CSV files that store the train/validation split are stored. 
 
 #### 3. `train_resnet.py`
-???
+Once the training data has been split into train and validation sets, the next step is training the ResNet component of our network, which is done by `train_resnet.py`. Using the train/validation split created by `create_data_slices.py`, this script trains a residual neural network (ResNet). The ResNet is either ResNet-18, ResNet-34 or ResNet-50, as predefined in `torchvision.models` but with slight alterations (removing the final layer and replacing it with two fully connected layers) in order to enable the network to predict from which class of patient ("normal" or "abnormal") a given slice came.
+
+The command required to run this script from the command prompt has the following shape:
+
+```python train-resnet.py <name> <resnet type> -s <seed> -d <data path> -ds <data split path> -lr <learning rate> -e <epochs> -b <batch size> -m <model path> -f <nr of features> -ts <target slices> -afp <flip probability> -arp <rotate probability> --tuple --pretrained```
+
+This command contains 15 parameters:
++ `<name>` The name of the model (can be any string), for tracking purposes).
++ `<resnet type>` The type of ResNet to use (resnet18, resnet34, resnet50).
++ `-s <seed>` The seed that the random components of the training procedure should use.
++ `-d <data path>` The path to where the separate slices are stored (identical to the `-o` parameter in `create_slices.py`).
++ `-ds <data split path>` The path to where the training/validation data split files are stored (identical to `-ds` in `create_data_split.py`).
++ `-lr <learning rate>` The learning rate to be used during training (default = 0.0001).
++ `-e <epochs>` The number of epochs the model should be trained for (default = 30. __WARNING__: each epoch takes approximately 1.5 hours, depending on hardware. If you do not want to wait for days for this model to stop training, consider lowering the number of epochs).
++ `-b <batch size>` Number of slices in one batch. Default = 16. __WARNING__: batch sizes larger than 16 might result in out-of-memory errors, depending on hardware).
++ `-m <model path>` Path to where the intermediate model parameters should be saved after each epoch. 
++ `-f <nr of features>` The size of the feature vector that the network should produce once the final layer is removed in the combined (ResNet + LSTM) network, i.e. the number of output features of the last fully connected layer. Default = 128.
++ `-ts <target slices>` Which slice indices of each patient to use; this can be a single slice index (in which case only the slices at that position in the list of slices of each patient will be used), a list of slice indices (in which case all slices at the specified indices will be used) or a tuple (in which case all slices starting from the first element up to but not including the last element of the tuple will be used). Note that values should always be between 0 and 31 (except for tuples, in which case ranges ending in 32 are possible). Default = (0, 32).
++ `-afp <flip probability>` Probability that training slices will be flipped left to right (part of our data augmentation). Default = 0.5.
++ `-arp <rotate probability>` Probability that training slices will be randomly slightly rotated (part of our data augmentation). Default = 0.5.
++ `--tuple` Whether or not the `-ts` parameter is a tuple. If this parameter is added, the `-ts` parameters will be treated as a tuple; if not, it will be treated as a list.
++ `--pretrained` Whether to use the pre-trained variant of the ResNet (as provided by `torchvision.models`). If this parameter is added, the pre-trained version is used; if not, the model will be trained from scratch.
 
 #### 4. `train_lstm.py`
 ???
