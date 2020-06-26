@@ -49,7 +49,7 @@ The command required to run this script from the command prompt has the followin
 
 ```python train-resnet.py <name> <resnet type> -s <seed> -d <data path> -ds <data split path> -lr <learning rate> -e <epochs> -b <batch size> -m <model path> -f <nr of features> -ts <target slices> -afp <flip probability> -arp <rotate probability> --tuple --pretrained```
 
-This command contains 15 parameters:
+This file has 15 parameters:
 + `<name>` The name of the model (can be any string), for tracking purposes).
 + `<resnet type>` The type of ResNet to use (resnet18, resnet34, resnet50).
 + `-s <seed>` The seed that the random components of the training procedure should use.
