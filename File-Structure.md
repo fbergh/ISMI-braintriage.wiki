@@ -42,9 +42,11 @@ Deprecated scrips are denoted with _(deprecated)_; scripts that you can run from
         + Script that takes several parameters in order to create a `Trainer` instance that  is used to train the LSTM part of our network on the  `PatientDataset` created from the data split obtained by running `create_data_split.py`, freezing the trained ResNet parameters and only updating parameters of the LSTM (see [[How-to]]).
     + `train-resnet.py`  __(runnable)__ 
         + Script that takes several parameters in order to create a `Trainer` instance that  is used to train the ResNet part of our network on the `SliceDataset` created from the data split obtained by running `create_data_split.py`; it trains the ResNet so that it should return values close to 1 if slices belong to an "abnormal" patients, and values close to 0 if they belong to "normal" patients (see [[How-to]]).
-- __visualization__: The code we used to create visualizations of the data, i.e., to display slices of brain scans.
+- __visualisation__: The code we used to create visualisations of the data, i.e., to display slices of brain scans, as well as to create plots used for failure analysis.
+    + `analysis_plotter.py` 
+        + Code for creating plots used for failure analysis (see `Failure_Analysis_Full.ipynb` & `Failure_Analysis_ResNet.ipynb`). `plot_roc_curve` plots the ROC-curve and shows the AUC score. `plot_confusion_matrix` creates a confusion matrix given a list of targets and predictions. 
     + `slice_plotter.py` 
-        + Code for plotting slices of patients. The `plot_slices` function shows the T2-Flair acquisition of each slice in a range of slices for a given patient, whereas the `plot_slices_by_acquisition` function plots all three acquisition types (T1, T2, T2-Flair) for a range of slices of a given patient.
+        + Code for plotting slices of patients. `plot_patient_slices` plots all 32 T2-Flair images of a patient, given all patient image data. The `plot_slices` function shows the T2-Flair acquisition of each slice in a range of slices for a given patient, whereas the `plot_slices_by_acquisition` function plots all three acquisition types (T1, T2, T2-Flair) for a range of slices of a given patient.
 + `differences.png` _(???)_
     + Image showing how every acquisition (T1, T2, T2-Flair) displays particular parts of brain scans (e.g. CSF, gray/white matter, inflamations).
 + `EDA.ipynb` 
