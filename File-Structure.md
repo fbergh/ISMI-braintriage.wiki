@@ -51,5 +51,7 @@ Deprecated scrips are denoted with _(deprecated)_; scripts that you can run from
     + Image showing how every acquisition (T1, T2, T2-Flair) displays particular parts of brain scans (e.g. CSF, gray/white matter, inflamations).
 + `EDA.ipynb` 
     + Notebook with code for exploratory data analysis (EDA). Currently, it contains code that creates intensity histograms for the T2-Flair acquisition, some preliminary preprocessing, and tests for the `plot_slices` and `plot_sices_by_acquistion` functions from `slice_plotter.py`.
++ `full-pipeline.ipynb` 
+    + Notebook that describes the full pipeline of our project. The whole notebook can be run to reproduce our results. It contains the parameters and a run section for all of the components of the pipeline: generating slice data, creating the train/validation split, training ResNet, training the LSTM, finetuning the CombinedNet, and predicting test data. Furthermore, it performs clean up to remove a temporary directory created during the process. 
 + `utils.py` 
     + File containing basic utility functions used across the code. Currently, the only function it contains is `set_seed`, which makes our pipeline more deterministic by setting seeds for random processes.
