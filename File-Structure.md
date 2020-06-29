@@ -17,7 +17,7 @@ Deprecated scrips are denoted with _(deprecated)_; scripts that you can run from
 - __failure_analysis__: Notebooks for failure analysis.
     + `Failure_Analysis_Full.ipynb`
 	    + A notebook used to perform failure analysis on the LSTM or Combined Network. Analysis contains a confusion matrix, classification matrix, ROC-curve and AUC, and visualisation of wrongly classified patients.
-    + `Failure_Analysis_ResNet.ipynb
+    + `Failure_Analysis_ResNet.ipynb`
 	    + A similar notebook used to perform failure analysis on the ResNet part of our network. Analysis consists of the same step as in `Failure_Analysis_Full.ipynb`, as well as visualisation of probabilities for each slice of normal and abnormal labeled patients.
 - __models__: Scripts containing specifications for the various components of our model.
     + `combined_net.py` 
