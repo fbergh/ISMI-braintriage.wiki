@@ -15,8 +15,10 @@ Deprecated scrips are denoted with _(deprecated)_; scripts that you can run from
     + `slice_dataset.py` 
         + Script containing the class for the dataset structure for slices, which is compatible with data loaders. The getter function for this dataset structure applies our preprocessing steps to the slices. This dataset structure is used to train the ResNet component of our network, which predicts whether a slice came from a "normal" or an "abnormal" patient.
 - __failure_analysis__: Notebooks for failure analysis.
-    + `failure_analysis.ipynb`
-	    + A notebook containing some very rudimentary code for failure analysis, currently produces a lot of errors.
+    + `Failure_Analysis_Full.ipynb`
+	    + A notebook used to perform failure analysis on the LSTM or Combined Network. Analysis contains a confusion matrix, classification matrix, ROC-curve and AUC, and visualisation of wrongly classified patients.
+    + `Failure_Analysis_ResNet.ipynb
+	    + A similar notebook used to perform failure analysis on the ResNet part of our network. Analysis consists of the same step as in `Failure_Analysis_Full.ipynb`, as well as visualisation of probabilities for each slice of normal and abnormal labeled patients.
 - __models__: Scripts containing specifications for the various components of our model.
     + `combined_net.py` 
         + The implementation of our complete network, which combines a ResNet (see `omnipotent_resnet.py`) and an LSTM (see `lstm.py`). The combined net takes a ResNet that has been trained to predict whether a slice came from a "normal" or an "abnormal" patient, removes the final layer in order to make the ResNet produce "feature vectors", and feeds these feature vectors to the LSTM. The `CombinedNet` class also contains a function that allows us to "freeze" the weights of the ResNet component, so that they will not be updated during training.
