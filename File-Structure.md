@@ -14,11 +14,6 @@ Deprecated scrips are denoted with _(deprecated)_; scripts that you can run from
         + Script containing functions for preprocessing slices. `preprocess` preprocesses images by standardizing and center cropping them (leaving images of 426 by 426 pixels). The `get_dataset_mean_std` function was used to find the mean and standard deviation per acquisition over the entire training set; the outputs of this function are now hardcoded into the standardisation.
     + `slice_dataset.py` 
         + Script containing the class for the dataset structure for slices, which is compatible with data loaders. The getter function for this dataset structure applies our preprocessing steps to the slices. This dataset structure is used to train the ResNet component of our network, which predicts whether a slice came from a "normal" or an "abnormal" patient.
-- __examples__: Some notebooks showing examples of pipelines for this project.
-    + `full-pipeline.ipynb`  _(deprecated)_
-        + A notebook containing an old version of our pipeline; it extracts slices from our dataset (now handled by `create_slices.py`, plots some slices (`slice_plotter.py`), splits both the the slice and the patient data into training and validation sets (`slice_dataframes.py`, `patient_dataframes.py`), defines an implementation of slice and patient datasets (`slice_dataset.py`, `patient_dataset.py`), combines the old feature vector model (`feature_vector_model.py`) with an LSTM (`lstm.py`) to create a combined network (`combined_net.py`), and trains the components of the network (contents of the __train__ folder).
-    + `train_vgg.ipynb` 
-        + The  baseline notebook that was provided in the project assignment; it trains and tests a VGG-based network to predict whether a patient is "normal" or "abnormal".
 - __failure_analysis__: Notebooks for failure analysis.
     + `failure_analysis.ipynb`
 	    + A notebook containing some very rudimentary code for failure analysis, currently produces a lot of errors.
