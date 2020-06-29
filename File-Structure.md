@@ -54,4 +54,4 @@ Deprecated scrips are denoted with _(deprecated)_; scripts that you can run from
 + `full-pipeline.ipynb` 
     + Notebook that describes the full pipeline of our project. The whole notebook can be run to reproduce our results. It contains the parameters and a run section for all of the components of the pipeline: generating slice data, creating the train/validation split, training ResNet, training the LSTM, finetuning the CombinedNet, and predicting test data. Furthermore, it performs clean up to remove a temporary directory created during the process. 
 + `utils.py` 
-    + File containing basic utility functions used across the code. Currently, the only function it contains is `set_seed`, which makes our pipeline more deterministic by setting seeds for random processes.
+    + File containing basic utility functions used across the code. It contains is `set_seed`, which makes our pipeline more deterministic by setting seeds for random processes. It also contains the function `clean_up`, which removes a temporary directory that is created when running the full pipeline for our project (see `full-pipeline.ipynb`)
