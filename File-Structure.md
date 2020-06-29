@@ -16,7 +16,7 @@ Deprecated scrips are denoted with _(deprecated)_; scripts that you can run from
         + Script containing the class for the dataset structure for slices, which is compatible with data loaders. The getter function for this dataset structure applies our preprocessing steps to the slices. This dataset structure is used to train the ResNet component of our network, which predicts whether a slice came from a "normal" or an "abnormal" patient.
 - __failure_analysis__: Notebooks for failure analysis.
     + `Failure_Analysis_Full.ipynb`
-	    + A notebook used to perform failure analysis on the LSTM or Combined Network. Analysis contains a confusion matrix, classification matrix, ROC-curve and AUC, and visualisation of wrongly classified patients.
+	    + A notebook used to perform failure analysis on the LSTM or Combined Network. Analysis contains a confusion matrix, classification metrics, ROC-curve and AUC, and visualisation of wrongly classified patients.
     + `Failure_Analysis_ResNet.ipynb`
 	    + A similar notebook used to perform failure analysis on the ResNet part of our network. Analysis consists of the same step as in `Failure_Analysis_Full.ipynb`, as well as visualisation of probabilities for each slice of normal and abnormal labeled patients.
 - __models__: Scripts containing specifications for the various components of our model.
