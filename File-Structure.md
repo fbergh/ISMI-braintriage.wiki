@@ -23,6 +23,8 @@ Some remarks on notation:
 		+ A notebook used to perform failure analysis on the full combined network after training the LSTM or finetuning the combined network. The analysis consists of a confusion matrix, classification metrics, ROC-curve and AUC, and visualisations of misclassified patients.
 	+ `Failure_Analysis_ResNet.ipynb`
 		+ A notebook used to perform failure analysis on the ResNet part of our network. Analysis consists of the same steps as in `Failure_Analysis_Full.ipynb`, as well as visualisation of probability predictions for each slice of patients labeled as normal or abnormal.
+    + `Preproc_Augment_Visualisation.ipynb`
+	    + A notebook with example visualisations of the original acquisitions of a random slice, the preprocessed version of this slice, and the augmented (flipped, rotated, flipped+rotated) versions of this slice, as a test and for clarification purposes.
 - __dataset__: All of the code for extracting slices from the data, splitting the training data into a training set and a validation set for training, and dataset structures for slices and patients that we can feed to data loaders.
 	+ `create_data_split.py` __(runnable)__
 		+ Runnable script containing functions for randomly splitting the data into a training and a validation set, making sure that there is no overlap between patients in the training and validation set (i.e. all slices of a patient are either part of train or part of validation). Running this file results in a train/validation split which is saved for use during training (so that all steps of our training procedure use the same validation set).
