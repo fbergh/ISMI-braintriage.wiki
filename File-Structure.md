@@ -10,15 +10,15 @@ Some remarks on notation:
 
 - __analysis__: Notebooks we used for analysis; both for exploratory data analysis (EDA) and analysis of the performance of the trained models on the validation set ("Failure Analysis").
 	+ `EDA_Histograms_Notebook_Creator.ipynb`
-		+ ???
+		+ A notebook which can be used to create other notebooks filled with scripts that are responsible for creating histograms. You have to specify the location of the data, the slices you would like to use, whether you would like to use normal and/or abnormal patient data and the name of the new notebook. When these parameters are specified you can run the cells and a new notebook will be created in the folder. If you open and run this newly created notebook you can inspect the histograms. The goal was to create an easy way to create and inspect histograms for each group member.
 	+ `EDA_histograms_overlapping_patients.ipynb`
-		+ ??? [this Google Drive](https://drive.google.com/drive/folders/1spe5uzaxuAWm_Les6Fyl_Y5BEq9CoS6D?usp=sharing)
+		+ A notebook used to inspect the differences in average pixel intesities of slices of normal and abnormal brains. The notebook with output can be found on [this Google Drive](https://drive.google.com/drive/folders/1spe5uzaxuAWm_Les6Fyl_Y5BEq9CoS6D?usp=sharing). The "unrun" cells can be found in this repository.
 	+ `EDA_nonoverlapping_histograms_abnormal_patients.ipynb`
-		+ ???
+		+ A notebook used to create histograms based on the average pixel intensities of slices or abnormal brains.
 	+ `EDA_nonoverlapping_histograms_normal_patients.ipynb`
-		+ ???
+		+ A notebook used to create histograms based on the average pixel intensities of slices or normal brains.
 	+ `EDA_RandomPlotter.ipynb`
-		+ ??? [this Google Drive](https://drive.google.com/drive/folders/1spe5uzaxuAWm_Les6Fyl_Y5BEq9CoS6D?usp=sharing)
+		+ A notebook used for visual inspection of the slices. In this notebook brains and slices of patients are randomly plotted and compared. Afterwards the most interesting patients are investigated more thoroughly by plitting all slices for each patient. The notebook with output can be found on [this Google Drive](https://drive.google.com/drive/folders/1spe5uzaxuAWm_Les6Fyl_Y5BEq9CoS6D?usp=sharing). The "unrun" cells can be found in this repository.
 	+ `Failure_Analysis_Full.ipynb`
 		+ A notebook used to perform failure analysis on the full combined network after training the LSTM or finetuning the combined network. The analysis consists of a confusion matrix, classification metrics, ROC-curve and AUC, and visualisations of misclassified patients.
 	+ `Failure_Analysis_ResNet.ipynb`
@@ -63,9 +63,9 @@ Some remarks on notation:
     + `analysis_plotter.py` 
         + Code for creating plots used for "failure analysis" (see `Failure_Analysis_Full.ipynb` & `Failure_Analysis_ResNet.ipynb`). `plot_roc_curve` plots the ROC-curve and shows the AUC score. `plot_confusion_matrix` creates a confusion matrix given a list of targets and predictions. 
     + `blob_plotter.py`
-	    + ???
+	    + This module contains methods that can be used to plot the slices with red circles around the brightest spots. It is especially usefull for slices with the T2-FLAIR acquisition.
 	+ `intensity_histogram.py`
-		+ ???
+		+ This module contains methods that are used to create histograms based on the average pixel intensities of slices and all normal and or abnormal patients. The average pixel intensities can be calculated over all slices, groups of slices and over all patients or only normal / abnormal patients. The histograms for both normal and abnormal patients are plotted in the same figure to make analysing more user-friendly. 
     + `slice_plotter.py` 
         + Code for plotting slices of patients. `plot_patient_slices` plots all 32 T2-Flair images of a patient, given all patient image data. The `plot_slices` function shows the T2-Flair acquisition of each slice in a range of slices for a given patient, whereas the `plot_slices_by_acquisition` function plots all three acquisition types (T1, T2, T2-Flair) for a range of slices of a given patient, and `plot_slice_by_acquisition` plots all three acquisitions for a single slice.
 + `full-pipeline.ipynb` 
