@@ -61,7 +61,7 @@ Some remarks on notation:
     + `analysis_plotter.py` 
         + Code for creating plots used for "failure analysis" (see `Failure_Analysis_Full.ipynb` & `Failure_Analysis_ResNet.ipynb`). `plot_roc_curve` plots the ROC-curve and shows the AUC score. `plot_confusion_matrix` creates a confusion matrix given a list of targets and predictions. 
     + `blob_plotter.py`
-	    + This module contains methods that can be used to plot the slices with red circles around the brightest spots. It is especially usefull for slices with the T2-FLAIR acquisition.
+	    + This module contains methods that can be used to plot the slices with red circles around the brightest spots. It is especially usefull for slices with the T2-FLAIR acquisition. It is used in `EDA_RandomPlotter.ipynb`.
 	+ `intensity_histogram.py`
 		+ This module contains methods that are used to create histograms based on the average pixel intensities of slices and all normal and or abnormal patients. The average pixel intensities can be calculated over all slices, groups of slices and over all patients or only normal/abnormal patients. The histograms for both normal and abnormal patients are plotted in the same figure to make analysing more user-friendly. 
     + `slice_plotter.py` 
