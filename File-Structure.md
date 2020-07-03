@@ -12,7 +12,7 @@ Some remarks on notation:
 	+ `EDA_Histograms_Notebook_Creator.ipynb`
 		+ A notebook which can be used to create other notebooks filled with cells for creating histograms. You have to specify the location of the data, the slices you would like to use, whether you would like to use normal and/or abnormal patient data and the name of the new notebook. When these parameters are specified you can run the cells and a new notebook will be created in the folder. If you open and run this newly created notebook you can inspect the histograms. The goal was to create an easy way to create and inspect histograms.
 	+ `EDA_Histograms_Patients.ipynb`
-		+ A notebook used to inspect the differences in average pixel intesities of slices of normal and abnormal brains. Not all cells in this notebook contain outputs; the cells with no output were not very interesting and took up too much space on github.
+		+ A notebook used to inspect the differences in average pixel intensities of slices of normal and abnormal brains. Not all cells in this notebook contain outputs; the cells with no output were not very interesting and took up too much space on github.
 	+ `EDA_RandomPlotter.ipynb`
 		+ A notebook used for visual inspection of the slices. In this notebook brains and slices of patients are randomly plotted and compared. Afterwards the most interesting patients are investigated more thoroughly by plotting all slices for each patient. Not all cells in this notebook contain outputs, the cells with no output were not very interesting and took up too much space on github.
 	+ `Failure_Analysis_CombinedNet.ipynb`
