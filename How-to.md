@@ -1,4 +1,3 @@
-
 This page contains a detailed explanation of how our code can be used to train and test a model that consists of a ResNet and an LSTM; all files that are denoted as __(runnable)__ in the [[File Structure]] page will be elaborated upon. Note that, because scheduling and running our code on Cartesius would take a long time, we opted to train our network on Google Cloud Platform; the default paths in each of these files point to where we stored the data on the Cloud Platform, not to where they are stored on Cartesius.
 
 Our `code` folder contains a single, easy-to-run notebook: `full-pipeline.ipynb`. This notebook calls all of the runnable files in the correct order, to perform all of the steps required to train and test our network. This notebook does not contain a lot of code; instead, to keep things modular and to allow us to easily run the various components of our code separately on cloud platforms, we opted to use separate scripts all containing different parts of our code, which the `full-pipeline.ipynb` notebook calls one by one. We did not actually use this notebook to produce our result -- we ran these files from a command prompt -- but the notebook works in exactly the same way, simply running these commands from a notebook instead of a command prompt. below, we will explain how these separate scripts work, and how to run them (separately, via command prompt) to reproduce our results.
@@ -94,6 +93,7 @@ Note that `train-combinednet.py` should be replaced with the path leading to the
 
 This file has 15 parameters, which are all identical to those used by `train-lstm.py`, with one exception:
 + `-l <lstm path>` The path to where the weights obtained from LSTM training are stored (i.e. the weights of the trained ResNet component + the trained LSTM component). This parameter works similarly to `-c` in `train-lstm.py`, but it uses the model files created by `train-lstm.py`, which include weights for both the ResNet and the LSTM component.
++ The number of epochs is 15 by default, and the default learning rate is set to 0.00001; both of these changes were made because this file is intended for fine-tuning the network, not for completely training it.
 
 #### 6. `submission.py`
 Finally, we created a script that creates a valid submission file that can be submitted to Grand Challenge, given a trained model. Using the model trained in the previous files, it predicts the labels ("normal"/"abnormal") for all patients in the final test set, which it then writes to a CSV submission file.
