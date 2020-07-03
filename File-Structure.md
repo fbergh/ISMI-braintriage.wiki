@@ -63,7 +63,7 @@ Some remarks on notation:
     + `blob_plotter.py`
 	    + This module contains methods that can be used to plot the slices with red circles around the brightest spots. It is especially usefull for slices with the T2-FLAIR acquisition.
 	+ `intensity_histogram.py`
-		+ This module contains methods that are used to create histograms based on the average pixel intensities of slices and all normal and or abnormal patients. The average pixel intensities can be calculated over all slices, groups of slices and over all patients or only normal / abnormal patients. The histograms for both normal and abnormal patients are plotted in the same figure to make analysing more user-friendly. 
+		+ This module contains methods that are used to create histograms based on the average pixel intensities of slices and all normal and or abnormal patients. The average pixel intensities can be calculated over all slices, groups of slices and over all patients or only normal/abnormal patients. The histograms for both normal and abnormal patients are plotted in the same figure to make analysing more user-friendly. 
     + `slice_plotter.py` 
         + Code for plotting slices of patients. `plot_patient_slices` plots all 32 T2-Flair images of a patient, given all patient image data. The `plot_slices` function shows the T2-Flair acquisition of each slice in a range of slices for a given patient, whereas the `plot_slices_by_acquisition` function plots all three acquisition types (T1, T2, T2-Flair) for a range of slices of a given patient, and `plot_slice_by_acquisition` plots all three acquisitions for a single slice.
 + `full-pipeline.ipynb` 
