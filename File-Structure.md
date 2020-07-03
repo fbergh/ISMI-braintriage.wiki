@@ -21,7 +21,7 @@ Some remarks on notation:
 		+ A notebook used for visual inspection of the slices. In this notebook brains and slices of patients are randomly plotted and compared. Afterwards the most interesting patients are investigated more thoroughly by plitting all slices for each patient. The notebook with output can be found on [this Google Drive](https://drive.google.com/drive/folders/1spe5uzaxuAWm_Les6Fyl_Y5BEq9CoS6D?usp=sharing). The "unrun" cells can be found in this repository.
 	+ `Failure_Analysis_CombinedNet.ipynb`
 		+ A notebook used to perform failure analysis on the full combined network finetuning the combined network. The analysis consists of a confusion matrix, classification metrics, ROC-curve and AUC, and visualisations of misclassified patients.
-        + `Failure_Analysis_LSTM.ipynb`
+    + `Failure_Analysis_LSTM.ipynb`
 		+ A notebook identical used to `Failure_Analysis_CombinedNet.ipynb` but instead used to analyse the combined network after training the LSTM, and thus before fine tuning the combined network. 
 	+ `Failure_Analysis_ResNet.ipynb`
 		+ A notebook used to perform failure analysis on the ResNet part of our network. Analysis consists of the same steps as in `Failure_Analysis_Full.ipynb`, as well as visualisation of probability predictions for each slice of patients labeled as normal or abnormal.
