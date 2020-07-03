@@ -24,7 +24,7 @@ Some remarks on notation:
     + `Failure_Analysis_LSTM.ipynb`
 		+ A notebook identical used to `Failure_Analysis_CombinedNet.ipynb` but instead used to analyse the combined network after training the LSTM, and thus before fine tuning the combined network. 
 	+ `Failure_Analysis_ResNet.ipynb`
-		+ A notebook used to perform failure analysis on the ResNet part of our network. Analysis consists of the same steps as in `Failure_Analysis_Full.ipynb`, as well as visualisation of probability predictions for each slice of patients labeled as normal or abnormal.
+		+ A notebook used to perform failure analysis on the ResNet part of our network. Analysis consists of the same steps as in `Failure_Analysis_CombinedNet.ipynb` and `Failure_Analysis_LSTM.ipynb`, as well as visualisation of probability predictions for each slice of patients labeled as normal or abnormal.
     + `Preproc_Augment_Visualisation.ipynb`
 	    + A notebook with example visualisations of the original acquisitions of a random slice, the preprocessed version of this slice, and the augmented (flipped, rotated, flipped+rotated) versions of this slice, as a test and for clarification purposes.
 - __dataset__: All of the code for extracting slices from the data, splitting the training data into a training set and a validation set for training, and dataset structures for slices and patients that we can feed to data loaders.
