@@ -1,4 +1,4 @@
-The list below contains all the information you need to understand all of the file structure in our project's `code` folder. For more information on how to run these files and/or reproduce our results, please see the [[How-to]] page of our wiki. Aside from the `code` folder, our project also has an `images` folder, which is described in the [[Images]] page of this Wiki.
+The list below contains all the information you need to understand all of the file structure in our project's `code` folder. For more information on how to run these files and/or reproduce our results, please see the [[How-to]] page of our wiki. Aside from the `code` folder, our project also has an `images` folder, which is described in the [[Images]] page of this Wiki, and a `submission` folder, which contains the `.csv` files of our submissions.
 
 Some remarks on notation:
 + Deprecated scrips are denoted with _(deprecated)_; these files are no longer used in the final version of our model but were left in for completeness.
