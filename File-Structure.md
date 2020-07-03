@@ -10,21 +10,17 @@ Some remarks on notation:
 
 - __analysis__: Notebooks we used for analysis; both for exploratory data analysis (EDA) and analysis of the performance of the trained models on the validation set ("Failure Analysis").
 	+ `EDA_Histograms_Notebook_Creator.ipynb`
-		+ A notebook which can be used to create other notebooks filled with scripts that are responsible for creating histograms. You have to specify the location of the data, the slices you would like to use, whether you would like to use normal and/or abnormal patient data and the name of the new notebook. When these parameters are specified you can run the cells and a new notebook will be created in the folder. If you open and run this newly created notebook you can inspect the histograms. The goal was to create an easy way to create and inspect histograms for each group member.
-	+ `EDA_histograms_overlapping_patients.ipynb`
-		+ A notebook used to inspect the differences in average pixel intesities of slices of normal and abnormal brains. The notebook with output can be found on [this Google Drive](https://drive.google.com/drive/folders/1spe5uzaxuAWm_Les6Fyl_Y5BEq9CoS6D?usp=sharing). The "unrun" cells can be found in this repository.
-	+ `EDA_nonoverlapping_histograms_abnormal_patients.ipynb`
-		+ A notebook used to create histograms based on the average pixel intensities of slices or abnormal brains.
-	+ `EDA_nonoverlapping_histograms_normal_patients.ipynb`
-		+ A notebook used to create histograms based on the average pixel intensities of slices or normal brains.
+		+ A notebook which can be used to create other notebooks filled with cells for creating histograms. You have to specify the location of the data, the slices you would like to use, whether you would like to use normal and/or abnormal patient data and the name of the new notebook. When these parameters are specified you can run the cells and a new notebook will be created in the folder. If you open and run this newly created notebook you can inspect the histograms. The goal was to create an easy way to create and inspect histograms.
+	+ `EDA_Histograms_Patients.ipynb`
+		+ A notebook used to inspect the differences in average pixel intesities of slices of normal and abnormal brains. Not all cells in this notebook contain outputs; the cells with no output were not very interesting and took up too much space on github.
 	+ `EDA_RandomPlotter.ipynb`
-		+ A notebook used for visual inspection of the slices. In this notebook brains and slices of patients are randomly plotted and compared. Afterwards the most interesting patients are investigated more thoroughly by plitting all slices for each patient. The notebook with output can be found on [this Google Drive](https://drive.google.com/drive/folders/1spe5uzaxuAWm_Les6Fyl_Y5BEq9CoS6D?usp=sharing). The "unrun" cells can be found in this repository.
+		+ A notebook used for visual inspection of the slices. In this notebook brains and slices of patients are randomly plotted and compared. Afterwards the most interesting patients are investigated more thoroughly by plotting all slices for each patient. Not all cells in this notebook contain outputs, the cells with no output were not very interesting and took up too much space on github.
 	+ `Failure_Analysis_CombinedNet.ipynb`
-		+ A notebook used to perform failure analysis on the full combined network finetuning the combined network. The analysis consists of a confusion matrix, classification metrics, ROC-curve and AUC, and visualisations of misclassified patients.
+		+ A notebook used to perform failure analysis on the fine-tuned combined network. The analysis consists of a confusion matrix, classification metrics, ROC-curve and AUC, and visualisations of misclassified patients.
     + `Failure_Analysis_LSTM.ipynb`
-		+ A notebook identical used to `Failure_Analysis_CombinedNet.ipynb` but instead used to analyse the combined network after training the LSTM, and thus before fine tuning the combined network. 
+		+ A notebook identical to `Failure_Analysis_CombinedNet.ipynb` but instead used to analyse the combined network after training the LSTM, i.e. before fine-tuning the combined network. 
 	+ `Failure_Analysis_ResNet.ipynb`
-		+ A notebook used to perform failure analysis on the ResNet part of our network. Analysis consists of the same steps as in `Failure_Analysis_CombinedNet.ipynb` and `Failure_Analysis_LSTM.ipynb`, as well as visualisation of probability predictions for each slice of patients labeled as normal or abnormal.
+		+ A notebook used to perform failure analysis on the ResNet part of our network. Analysis consists of the same steps as in `Failure_Analysis_CombinedNet.ipynb` and `Failure_Analysis_LSTM.ipynb`, as well as visualisations of probability predictions for each slice of patients labeled as normal or abnormal.
     + `Preproc_Augment_Visualisation.ipynb`
 	    + A notebook with example visualisations of the original acquisitions of a random slice, the preprocessed version of this slice, and the augmented (flipped, rotated, flipped+rotated) versions of this slice, as a test and for clarification purposes.
 - __dataset__: All of the code for extracting slices from the data, splitting the training data into a training set and a validation set for training, and dataset structures for slices and patients that we can feed to data loaders.
